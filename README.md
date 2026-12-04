@@ -19,3 +19,7 @@ Open notebooks/nps_visits.ipynb in VS Code and click Run All.
 
 ## Run the app
 streamlit run app/app.py
+
+
+##deployed link
+https://hmcztquey6erf8j2fzfwsn.streamlit.app/
