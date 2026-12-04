@@ -1,0 +1,5 @@
+Model,RMSE (log),R2 (log),MAE (visits),RMSE (visits)
+Ridge,0.429,0.955,11825.25,34807.15
+Random Forest,0.439,0.953,11139.377,37116.526
+Gradient Boosting,0.42,0.957,11002.221,33490.137
+Gradient Boosting (tuned),0.422,0.957,11329.484,34609.124
